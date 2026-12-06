@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111115,50:6b1014,100:b92025&height=210&section=header&text=Omar%20Ashraf&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20ECPC%20Problem%20Solver%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Head%20of%20HR%20%40%20CAT%20Reloaded&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="Omar Ashraf Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111115,50:6b1014,100:b92025&height=210&section=header&text=Omar%20Ashraf&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20ECPC%20Problem%20Solver%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20XHead%20of%20HR%20%40%20CAT%20Reloaded&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="Omar Ashraf Header Banner" />
 
 <a href="https://3mooro.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=B92025&center=true&vCenter=true&width=720&lines=Building+secure%2C+scalable+full-stack+platforms.;Competitive+Programmer+%E2%80%A2+ECPC+Contestant.;Cybersecurity%2C+Linux+%26+Embedded+Systems+Enthusiast.;Head+of+HR+%26+Core+Builder+%40+CAT+Reloaded." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=B92025&center=true&vCenter=true&width=720&lines=Building+secure%2C+scalable+full-stack+platforms.;Competitive+Programmer+%E2%80%A2+ECPC+Contestant.;Cybersecurity%2C+Linux+%26+Embedded+Systems+Enthusiast.;XHead+of+HR+%26+Core+Builder+%40+CAT+Reloaded." alt="Typing SVG" />
 </a>
 
 <p>
@@ -18,14 +18,14 @@
 
 ### About Me
 
-I'm **Omar Ashraf Abd-Elghani**, a **Communications & Computer Engineering (CCE)** student at **Mansoura University**, **Full-Stack Software Engineer**, **Competitive Programmer (ECPC Contestant)**, and **Head of HR at [CAT Reloaded](https://catreloaded.org)**.
+I'm **Omar Ashraf Abd-Elghani**, a **Communications & Computer Engineering (CCE)** student at **Mansoura University**, **Full-Stack Software Engineer**, **Competitive Programmer (ECPC Contestant)**, and **XHead of HR at [CAT Reloaded](https://catreloaded.org)**.
 
 I enjoy engineering end-to-end production systems that bridge **secure backend architecture, automation, web platforms, cybersecurity, and hardware integration** — while sharpening algorithmic thinking through competitive programming.
 
 - **Currently Building:** Production team management, recruitment, OAuth2, and Season Filtration infrastructure for **CAT Reloaded** (`1,270+` members, `17` technical & non-technical circles)
 - **Competitive Programming:** **ECPC (Egyptian Collegiate Programming Contest)** contestant & active **ICPC Mansoura** problem solver
 - **Security & Systems:** Cybersecurity fundamentals, Kali Linux, system administration, Burp Suite, and CTF challenges (`CAT_CTF`)
-- **Leadership:** Head of HR at **CAT Reloaded** — leading talent pipelines, circle-scoped HR teams, and large-scale technical events
+- **Leadership:** XHead of HR at **CAT Reloaded** — led talent pipelines, circle-scoped HR teams, and large-scale technical events
 - **Location:** Mansoura, Egypt | **Portfolio:** [3mooro.github.io](https://3mooro.github.io)
 
 ---
