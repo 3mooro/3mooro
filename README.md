@@ -93,8 +93,8 @@ I enjoy engineering end-to-end production systems that bridge **secure backend a
 ### GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=3mooro&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=b92025&icon_color=b92025&text_color=e6edf3&border_color=30363d" alt="Omar's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3mooro&layout=compact&bg_color=0d1117&title_color=b92025&text_color=e6edf3&border_color=30363d" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=3mooro&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=b92025&icon_color=b92025&text_color=e6edf3&border_color=30363d" alt="Omar's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=3mooro&layout=compact&bg_color=0d1117&title_color=b92025&text_color=e6edf3&border_color=30363d" alt="Top Languages" />
 </div>
 
 <div align="center">
